@@ -6,8 +6,8 @@
   "effort": "medium",
   "runners": {
     "agy": {
-      "model": "gemini-pro-orchestrator",
-      "effort": null
+      "model": "gemini-4-neon-medium",
+      "effort": "medium"
     }
   },
   "prompt_file": "docs/unattended-prompt.md",
